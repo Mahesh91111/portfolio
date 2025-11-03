@@ -1,0 +1,227 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  background-color: black;
+  color: white;
+}
+nav {
+  border: 3px solid aqua;
+  width: 650px;
+  margin: 10px auto;
+  background-color: aqua;
+ border-radius: 15px;
+  /* background: linear-gradient(to right, rgb(255, 0, 0), rgb(207, 213, 216)); */ 
+}
+.navlist {
+  list-style: none;
+  display: inline;
+}
+.navlisttext {
+  text-decoration: none;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  color: black;
+}
+.maintitle {
+  text-align: center;
+  background: #651f94;
+  background: linear-gradient(
+    90deg,
+    rgba(101, 31, 148, 1) 0%,
+    rgba(253, 29, 29, 1) 50%,
+    rgba(252, 176, 69, 1) 100%
+  );
+  background-clip: text;
+  color: transparent;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 35px;
+}
+.parainfo {
+  text-align: center;
+  background: #651f94;
+  background: linear-gradient(
+    90deg,
+    rgba(101, 31, 148, 1) 0%,
+    rgba(253, 29, 29, 1) 50%,
+    rgba(252, 176, 69, 1) 100%
+  );
+  background-clip: text;
+  color: transparent;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.herovideo {
+  width: 100%;
+}
+.parainfo {
+  text-align: center;
+  margin: 20px;
+}
+section,
+footer {
+  width: 90%;
+  background-color: rgb(54, 119, 119);
+  border: 5px solid aquamarine;
+  border-radius: 15px;
+  margin: 20px auto;
+  padding: 20px 50px;
+  box-shadow: 5px 5px 10px red;
+  transition: all 0.3s ease-in-out;
+}
+section:hover {
+  transform: scale(1.05);
+  transform: translateY(-5px);
+}
+.section-title {
+  margin-bottom: 10px;
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 44%
+  );
+  background-clip: text;
+  color: transparent;
+}
+button {
+  background: rgb(238, 130, 143);
+  border: 5px solid red;
+  border-radius: 15px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.Learninggoals {
+  margin-top: 10px;
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 44%
+  );
+  background-clip: text;
+  color: transparent;
+}
+.goals {
+  margin-top: 10px;
+}
+.food {
+  list-style: none;
+  padding-left: 10px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgb(200, 30, 30) 0%,
+    rgba(252, 70, 107, 1) 44%
+  );
+  background-clip: text;
+  color: transparent;
+}
+.net {
+  list-style: none;
+  padding-left: 10px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgb(159, 17, 29) 0%,
+    rgba(252, 70, 107, 1) 44%
+  );
+  background-clip: text;
+  color: transparent;
+}
+.projects1 {
+  background-color: grey;
+  width: 500px;
+  border: 5px solid rgb(128, 128, 128);
+  border-radius: 15px;
+  display: inline-block;
+  margin-right: 10px;
+  box-shadow: 5px 5px 10px rgba(153, 173, 27, 0.877);
+}
+.projects2 {
+  background-color: grey;
+  width: 500px;
+  border: 5px solid rgb(128, 128, 128);
+  border-radius: 15px;
+  margin-top: 20px;
+  display: inline-block;
+  margin-left: 100px;
+  box-shadow: 5px 5px 10px rgba(153, 173, 27, 0.877);
+}
+.list {
+  list-style: none;
+}
+.mail,
+.phone {
+  text-decoration: none;
+  background: radial-gradient(
+    circle,
+    rgb(200, 30, 30) 0%,
+    rgba(252, 70, 107, 1) 44%
+  );
+  background-clip: text;
+  color: transparent;
+}
+.mailinfo {
+  background-color: grey;
+  width: 480px;
+  height: 30px;
+  border-radius: 15px;
+  padding-top: 5px;
+  margin-bottom: 20px;
+  display: inline-block;
+  margin-right: 140px;
+  text-align: center;
+  box-shadow: 5px 5px 10px rgba(153, 173, 27, 0.877);
+}
+.phoneinfo {
+  background-color: grey;
+  height: 30px;
+  padding-top: 5px;
+  width: 480px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  display: inline-block;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  box-shadow: 5px 5px 10px rgba(153, 173, 27, 0.877);
+}
+.contactme {
+  background: #651f94;
+  background: linear-gradient(
+    90deg,
+    rgb(74, 4, 9) 0%,
+    rgba(253, 29, 29, 1) 50%,
+    rgba(252, 176, 69, 1) 100%
+  );
+  background-clip: text;
+  color: transparent;
+}
+.git,
+.link {
+  margin-bottom: 20px;
+  display: inline-block;
+  margin-right: 10px;
+}
+.uparrow {
+  color: blue;
+  font-size: 30px;
+  margin-left: 1200px;
+}
+.imggit{
+  border-radius: 50%;
+  height: 20px;
+}
+.imglinlk{
+  border-radius: 50%;
+}
